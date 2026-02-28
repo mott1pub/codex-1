@@ -1,0 +1,22 @@
+openapi: 3.0.3
+info:
+  title: Status API
+  version: 1.0.0
+paths:
+  /status:
+    get:
+      summary: Service status
+      operationId: getStatus
+      responses:
+        "200":
+          description: Service is available
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  - status
+                properties:
+                  status:
+                    type: string
+                    example: ok
